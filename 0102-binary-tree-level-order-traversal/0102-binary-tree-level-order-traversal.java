@@ -1,27 +1,24 @@
+
 class Solution {
-    public static int Hight_Tree(TreeNode root){
-        if(root==null) return 0;
-        if(root.left==null && root.right==null) return 0;
-        return (1+ Math.max(Hight_Tree(root.left),Hight_Tree(root.right)));
-    }
-    public void Nth_Level(TreeNode x,int n,List<Integer> num){
-         if(x==null) return;
-         if(n==1) {
-            num.add(x.val);
-            return;
-        } 
-        Nth_Level(x.left,n-1,num);
-        Nth_Level(x.right,n-1,num);
-    }
     public List<List<Integer>> levelOrder(TreeNode root) {
-        int level=Hight_Tree(root)+1; 
-        List<List<Integer>> ans = new ArrayList<>();
-        if(root==null) return new ArrayList<>();
-        for(int i=1;i<=level;i++){
-            List<Integer> num = new ArrayList<>();
-            Nth_Level(root, i,num );
-            ans.add(num);
-        } 
-        return ans;
+        Queue<TreeNode> qu = new LinkedList<>();
+        List<List<Integer>> list=new ArrayList<>();
+        if (root != null) qu.offer(root);
+        else return new ArrayList<List<Integer>>();
+        while (!qu.isEmpty()) {
+            int size = qu.size();
+            List<Integer> ans=new ArrayList<>();
+            for (int i = 0; i < size; i++) {
+            TreeNode prt = qu.poll();
+
+            ans.add(prt.val);
+
+            if (prt.left != null) qu.offer(prt.left);
+            if (prt.right != null) qu.offer(prt.right);
+        }
+            list.add(ans);
+        }
+        return list;
+        
     }
 }
