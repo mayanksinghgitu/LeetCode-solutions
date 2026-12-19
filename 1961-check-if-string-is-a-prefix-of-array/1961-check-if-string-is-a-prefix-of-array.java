@@ -8,10 +8,9 @@ class Solution {
                 break;
         }
         String str = sb.toString();
-        if (s.length() < str.length() || s.length() > str.length())
-            return false;
+
         for (int i = 0; i < Math.min(n, str.length()); i++) {
-            if (str.charAt(i) != s.charAt(i))
+            if (str.charAt(i) != s.charAt(i) || (s.length() < str.length() || s.length() > str.length()))
                 return false;
         }
         return true;
