@@ -110,6 +110,7 @@ A collection of all my Java solutions to LeetCode problems solved from August 21
 | [0002-add-two-numbers](https://github.com/mayanksinghgitu/LeetCode-solutions/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/mayanksinghgitu/LeetCode-solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/mayanksinghgitu/LeetCode-solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/mayanksinghgitu/LeetCode-solutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/mayanksinghgitu/LeetCode-solutions/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mayanksinghgitu/LeetCode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0504-base-7](https://github.com/mayanksinghgitu/LeetCode-solutions/tree/master/0504-base-7) |
@@ -613,4 +614,8 @@ A collection of all my Java solutions to LeetCode problems solved from August 21
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/mayanksinghgitu/LeetCode-solutions/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mayanksinghgitu/LeetCode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
